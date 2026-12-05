@@ -8,6 +8,8 @@ Tenho interesse em tecnologia, programação e inovação
 
 ## Atualmente estou aprendendo
 
+
+
 - Lógica de programação
 - Java Script
 - HTML E CSS
