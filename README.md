@@ -12,4 +12,4 @@ Tenho interesse em tecnologia, programação e inovação
 - Java Script
 - HTML E CSS
 - Git e GitHub
-- Desenvolvimento de Sistemas
+- Desenvolvimento de Sistemassdd
