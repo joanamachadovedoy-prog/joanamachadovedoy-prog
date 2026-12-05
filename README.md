@@ -8,6 +8,8 @@ Tenho interesse em tecnologia, programação e inovação
 
 ## Atualmente estou aprendendo
 
+## Atualmente estou aprendendo algo
+
 
 
 - Lógica de programação
