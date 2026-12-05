@@ -6,9 +6,9 @@ Sou estudante do curso Técnico em Desenvolvimento de Sistemas do Senac São Leo
 
 Tenho interesse em tecnologia, programação e inovação
 
-## Atualmente estou aprendendo
 
-## Atualmente estou aprendendo algo
+
+## Atualmente estou aprendendo 
 
 
 
