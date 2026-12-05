@@ -1,12 +1,10 @@
-Olá, eu sou Joana 
+# Olá, eu sou Joana 
 
 ## Sobre mim
 
 Sou estudante do curso Técnico em Desenvolvimento de Sistemas do Senac São Leopoldo.
 
-Tenho interesse em tecnologia, programação e inovação
-
-
+Tenho interesse em tecnologia, programação e inovação.
 
 ## Atualmente estou aprendendo 
 
